@@ -1,0 +1,20 @@
+{
+  "settings": "الإعدادات",
+  "profile_name": "غادة الحمدان",
+  "profile_phone": "+966 530299948",
+
+  "dark_mode": "الوضع الداكن",
+  "notifications": "الإشعارات",
+  "privacy": "الخصوصية",
+  "security": "الأمان",
+  "main": "الرئيسية",
+  "appearance": "المظهر",
+  "language": "اللغة",
+  "ask_question": "اسأل سؤال",
+  "faq": "الأسئلة الشائعة",
+
+  "nav_home": "الرئيسية",
+  "nav_contacts": "جهات الاتصال",
+  "nav_chats": "المحادثات",
+  "nav_settings": "الإعدادات"
+}

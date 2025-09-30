@@ -1,0 +1,20 @@
+{
+  "settings": "Settings",
+  "profile_name": "Ghadah Alhamdan",
+  "profile_phone": "+966 530299948",
+
+  "dark_mode": "Dark Mode",
+  "notifications": "Notifications",
+  "privacy": "Privacy",
+  "security": "Security",
+  "main": "Main",
+  "appearance": "Appearance",
+  "language": "Language",
+  "ask_question": "Ask a Question",
+  "faq": "FAQ",
+
+  "nav_home": "Home",
+  "nav_contacts": "Contacts",
+  "nav_chats": "Chats",
+  "nav_settings": "Settings"
+}
