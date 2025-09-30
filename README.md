@@ -34,6 +34,6 @@ A simple Flutter app that demonstrates:
 
 
 ## Setup Instructions ⚡
-1. Clone the repository
-2. Install dependencies
-3. Run the app
+1. Clone the repository: https://github.com/Camp-management/settings-page-design-GhadahAlhamdan
+2. Install dependencies: flutter pub get
+3. Run the app: flutter run
