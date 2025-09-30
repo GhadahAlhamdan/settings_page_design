@@ -28,9 +28,9 @@ A simple Flutter app that demonstrates:
 
 
 ## Packages Used 🛠
-flutter/material.dart → Core Flutter widgets.
-easy_localization → For multi-language support.
-shared_preferences → For saving user settings (theme & language).
+1. flutter/material.dart → Core Flutter widgets.
+2. easy_localization → For multi-language support.
+3. shared_preferences → For saving user settings (theme & language).
 
 
 ## Setup Instructions ⚡
